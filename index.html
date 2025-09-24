@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishi Rin Saathi - भारत सरकार कृषि ऋण प्लेटफॉर्म</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Language Option -->
+    <div class="lang-option">
+        <a href="#" class="lang-btn active" data-lang="hi">हिन्दी</a>
+        <a href="#" class="lang-btn" data-lang="en">English</a>
+        <a href="#" class="lang-btn" data-lang="ta">தமிழ்</a>
+        <a href="#" class="lang-btn" data-lang="te">తెలుగు</a>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iIzEzODgwOCIgc3Ryb2tlPSIjRkY5OTMzIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNDAgMzAgTDUwIDQwIEw2MCAzMCBMNzAgNDAgTDUwIDYwIEwzMCA0MCBaIiBmaWxsPSIjRkY5OTMzIi8+PC9zdmc+" alt="Government of India Emblem" class="logo-img">
+                <div class="logo-text">
+                    <h1><span class="hi">कृषि रिन साथी</span><br>Krishi Rin Saathi</h1>
+                    <div class="tagline">किसानों की उन्नति, देश की प्रगति | Farmers' Prosperity, Nation's Progress</div>
+                    <div class="ministry">कृषि एवं किसान कल्याण मंत्रालय, भारत सरकार</div>
+                </div>
+            </div>
+            <div class="auth-buttons">
+                <button class="btn btn-outline" id="loginBtn">लॉगिन</button>
+                <button class="btn btn-primary" id="registerBtn">पंजीकरण</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <marquee behavior="scroll" direction="left">✅ नया: पीएम-किसान सम्मान निधि लाभार्थी अब सीधे ऋण आवेदन से जोड़ें | ✅ New: PM-KISAN beneficiaries can now link directly to loan applications | ✅ Kisan Credit Card (KCC) holders get instant credit score updates</marquee>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <ul>
+                <li><a href="#" class="active" data-content="home">होम</a></li>
+                <li><a href="#" data-content="schemes">ऋण योजनाएं</a></li>
+                <li><a href="#" data-content="score">क्रेडिट स्कोर</a></li>
+                <li><a href="#" data-content="insurance">बीमा</a></li>
+                <li><a href="#" data-content="market">बाजार मूल्य</a></li>
+                <li><a href="#" data-content="help">सहायता</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home-content">
+            <div class="hero-content">
+                <h2>स्वचालित कृषि ऋण स्वीकृति प्लेटफॉर्म</h2>
+                <p>उन्नत तकनीक से आपका क्रेडिट स्कोर बनाएं और मिनटों में ऋण स्वीकृति पाएं। Artificial Intelligence, Satellite Data और Government Databases के एकीकरण द्वारा संचालित।</p>
+                <div class="hero-buttons">
+                    <button class="hero-btn hero-btn-primary" id="checkScoreBtn">अपना क्रेडिट स्कोर जानें</button>
+                    <button class="hero-btn hero-btn-secondary" id="applyLoanBtn">ऋण के लिए आवेदन करें</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="quick-links">
+            <div class="links-container">
+                <div class="link-card" data-link="pmkisan">
+                    <i class="fas fa-rupee-sign"></i>
+                    <h3>PM-KISAN</h3>
+                    <p>Check your beneficiary status and installments</p>
+                </div>
+                <div class="link-card" data-link="enam">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>e-NAM</h3>
+                    <p>National Agriculture Market prices</p>
+                </div>
+                <div class="link-card" data-link="soil">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Soil Health Card</h3>
+                    <p>Get your soil health report</p>
+                </div>
+                <div class="link-card" data-link="insurance">
+                    <i class="fas fa-umbrella"></i>
+                    <h3>Fasal Bima</h3>
+                    <p>Crop insurance application and claim status</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>हमारी सेवाएं</h2>
+                    <p>भारत के किसानों के लिए विशेष रूप से डिज़ाइन की गई व्यापक डिजिटल सुविधाएं</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Credit Assessment Section -->
+        <section class="assessment-section" id="assessment-content" style="display: none;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>उन्नत क्रेडिट मूल्यांकन</h2>
+                    <p>आपकी क्रेडिट प्रोफाइल का विस्तृत विश्लेषण</p>
+                </div>
+                
+                <div class="assessment-card">
+                    <h3>उन्नत मूल्यांकन</h3>
+                    <p>आपकी आधारभूत स्थिति में योगदान देने वाले कारक:</p>
+                    
+                    <div class="assessment-points">
+                        <div class="point positive">
+                            <i class="fas fa-check-circle"></i>
+                            <span>अच्छी क्रेडिट प्रोफाइल</span>
+                        </div>
+                        <div class="point positive">
+                            <i class="fas fa-check-circle"></i>
+                            <span>2 एकड़ कृषि योग्य भूमि</span>
+                        </div>
+                        <div class="point neutral">
+                            <i class="fas fa-info-circle"></i>
+                            <span>सक्रिय ऋण विचार</span>
+                        </div>
+                        <div class="point positive">
+                            <i class="fas fa-check-circle"></i>
+                            <span>नई खेती से संचालित बाजार व्यवहार्यता</span>
+                        </div>
+                    </div>
+                    
+                    <div class="recommended-banks">
+                        <h3>अनुशंसित बैंक</h3>
+                        <p>आपकी आवश्यकताओं के अनुकूल दरों पर ऋण प्रदान करने वाले बैंक:</p>
+                        
+                        <div class="bank-cards">
+                            <div class="bank-card">
+                                <div class="bank-header">
+                                    <h4>स्टेट बैंक ऑफ इंडिया</h4>
+                                    <div class="bank-rating">★★★★☆</div>
+                                </div>
+                                <div class="bank-details">
+                                    <div class="detail">
+                                        <span class="label">ब्याज दर:</span>
+                                        <span class="value">7.5% - 9.5%</span>
+                                    </div>
+                                    <div class="detail">
+                                        <span class="label">प्रसंस्करण समय:</span>
+                                        <span class="value">15-20 दिन</span>
+                                    </div>
+                                </div>
+                                <div class="bank-features">
+                                    <h5>विशेष सुविधाएं:</h5>
+                                    <ul>
+                                        <li>फसल बीमा</li>
+                                        <li>सुरक्षित लेनदेन</li>
+                                        <li>किसान सहायता</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary apply-bank-btn" data-bank="sbi">अभी आवेदन करें</button>
+                                <button class="btn btn-outline bank-details-btn" data-bank="sbi">विवरण</button>
+                            </div>
+                            
+                            <div class="bank-card">
+                                <div class="bank-header">
+                                    <h4>HDFC बैंक</h4>
+                                    <div class="bank-rating">★★★☆☆</div>
+                                </div>
+                                <div class="bank-details">
+                                    <div class="detail">
+                                        <span class="label">ब्याज दर:</span>
+                                        <span class="value">8.0% - 10.6%</span>
+                                    </div>
+                                    <div class="detail">
+                                        <span class="label">प्रसंस्करण समय:</span>
+                                        <span class="value">10-15 दिन</span>
+                                    </div>
+                                </div>
+                                <div class="bank-features">
+                                    <h5>विशेष सुविधाएं:</h5>
+                                    <ul>
+                                        <li>कानूनी प्रावधान</li>
+                                        <li>त्वरित वितरण</li>
+                                        <li>विशेषज्ञ सहायता</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary apply-bank-btn" data-bank="hdfc">अभी आवेदन करें</button>
+                                <button class="btn btn-outline bank-details-btn" data-bank="hdfc">विवरण</button>
+                            </div>
+                            
+                            <div class="bank-card">
+                                <div class="bank-header">
+                                    <h4>पंजाब नेशनल बैंक</h4>
+                                    <div class="bank-rating">★★★★☆</div>
+                                </div>
+                                <div class="bank-details">
+                                    <div class="detail">
+                                        <span class="label">ब्याज दर:</span>
+                                        <span class="value">7.0% - 9.0%</span>
+                                    </div>
+                                    <div class="detail">
+                                        <span class="label">प्रसंस्करण समय:</span>
+                                        <span class="value">10-15 दिन</span>
+                                    </div>
+                                </div>
+                                <div class="bank-features">
+                                    <h5>विशेष सुविधाएं:</h5>
+                                    <ul>
+                                        <li>सरकारी चार्टर</li>
+                                        <li>कम प्रसंस्करण शुल्क</li>
+                                        <li>ग्रामीण क्षेत्रों में उपस्थिति</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary apply-bank-btn" data-bank="pnb">अभी आवेदन करें</button>
+                                <button class="btn btn-outline bank-details-btn" data-bank="pnb">विवरण</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bank Application Form -->
+        <section class="bank-application" id="bank-application-content" style="display: none;">
+            <div class="container">
+                <div class="application-header">
+                    <h2 id="bank-name">स्टेट बैंक ऑफ इंडिया</h2>
+                    <p>ऋण आवेदन फॉर्म</p>
+                </div>
+                
+                <div class="loan-summary">
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <span class="label">ऋण राशि</span>
+                            <span class="value" id="loan-amount-value">₹90,666</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">ब्याज दर</span>
+                            <span class="value" id="interest-rate-value">7.5% - 9.5%</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">प्रसंस्करण समय</span>
+                            <span class="value" id="processing-time-value">15-20 दिन</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">अधिकतम राशि</span>
+                            <span class="value">₹500,000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-container">
+                    <h3>ऋण आवेदन विवरण</h3>
+                    <p>कृपया अपने ऋण आवेदन के लिए सभी आवश्यक विवरण भरें।</p>
+                    
+                    <form id="bank-loan-application-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="requested-amount">अनुरोधित ऋण राशि (₹)</label>
+                                <div class="input-with-icon">
+                                    <input type="text" id="requested-amount" class="form-control" value="90,666" readonly>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="repayment-tenure">चुकौती अवधि</label>
+                                <div class="input-with-icon">
+                                    <select id="repayment-tenure" class="form-control" required>
+                                        <option value="">अवधि चुनें</option>
+                                        <option value="6">6 महीने</option>
+                                        <option value="12">12 महीने</option>
+                                        <option value="24">24 महीने</option>
+                                        <option value="36">36 महीने</option>
+                                    </select>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="loan-purpose">ऋण का उद्देश्य</label>
+                                <div class="input-with-icon">
+                                    <select id="loan-purpose" class="form-control" required>
+                                        <option value="">उद्देश्य चुनें</option>
+                                        <option value="seeds">बीज और उर्वरक</option>
+                                        <option value="equipment">कृषि उपकरण</option>
+                                        <option value="irrigation">सिंचाई प्रणाली</option>
+                                        <option value="storage">भंडारण सुविधाएं</option>
+                                        <option value="other">अन्य</option>
+                                    </select>
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="monthly-income">मासिक आय (₹)</label>
+                                <input type="text" id="monthly-income" class="form-control" placeholder="मासिक आय दर्ज करें" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guarantor-name">गारंटर का नाम</label>
+                                <input type="text" id="guarantor-name" class="form-control" placeholder="गारंटर का पूरा नाम दर्ज करें" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guarantor-contact">गारंटर संपर्क</label>
+                                <input type="tel" id="guarantor-contact" class="form-control" placeholder="गारंटर का फोन नंबर दर्ज करें" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bank-account">बैंक खाता संख्या</label>
+                                <input type="text" id="bank-account" class="form-control" placeholder="अपना खाता नंबर दर्ज करें" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="ifsc-code">IFSC कोड</label>
+                                <input type="text" id="ifsc-code" class="form-control" placeholder="बैंक IFSC कोड दर्ज करें" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="additional-info">अतिरिक्त जानकारी (वैकल्पिक)</label>
+                            <textarea id="additional-info" class="form-control" placeholder="अपनी कृषि गतिविधियों या ऋण आवश्यकताओं के बारे में कोई अतिरिक्त जानकारी"></textarea>
+                        </div>
+                        
+                        <div class="required-documents">
+                            <h4>आवश्यक दस्तावेज</h4>
+                            <div class="documents-grid">
+                                <div class="document-list">
+                                    <ul>
+                                        <li>आधार कार्ड</li>
+                                        <li>बैंक स्टेटमेंट (6 महीने)</li>
+                                        <li>फसल बीमा कागजात</li>
+                                    </ul>
+                                </div>
+                                <div class="document-list">
+                                    <ul>
+                                        <li>जमीन राजस्व रिकॉर्ड</li>
+                                        <li>आय प्रमाण पत्र</li>
+                                        <li>पासपोर्ट आकार की तस्वीरें</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="cancel-application">रद्द करें</button>
+                            <button type="submit" class="btn btn-primary">आवेदन जमा करें</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Success Section -->
+        <section class="application-success" id="application-success-content" style="display: none;">
+            <div class="container">
+                <div class="success-card">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h2>आवेदन सफलतापूर्वक जमा किया गया!</h2>
+                    <p>आपका ऋण आवेदन प्राप्त कर लिया गया है और समीक्षा के अधीन है</p>
+                    
+                    <div class="application-id">
+                        <span class="label">आवेदन आईडी</span>
+                        <span class="value" id="application-id-value">STA199423</span>
+                    </div>
+                    
+                    <div class="application-details">
+                        <h3>आवेदन विवरण</h3>
+                        <div class="details-grid">
+                            <div class="detail-item">
+                                <span class="label">बैंक</span>
+                                <span class="value" id="success-bank-name">स्टेट बैंक ऑफ इंडिया</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">ऋण राशि</span>
+                                <span class="value" id="success-loan-amount">₹90,666</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">ब्याज दर</span>
+                                <span class="value" id="success-interest-rate">7.5% - 9.5%</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">प्रसंस्करण समय</span>
+                                <span class="value" id="success-processing-time">15-20 दिन</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="next-steps">
+                        <h3>अगले कदम</h3>
+                        <div class="steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>दस्तावेज़ सत्यापन</h4>
+                                    <p>बैंक अधिकारी 24-48 घंटों के भीतर आपसे संपर्क करेगा</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>क्षेत्र सत्यापन</h4>
+                                    <p>जमीन और फसल मूल्यांकन के लिए साइट भ्रमण</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>ऋण स्वीकृति और वितरण</h4>
+                                    <p>अंतिम स्वीकृति और आपके खाते में धनराशि स्थानांतरण</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="success-actions">
+                        <button class="btn btn-outline" id="back-to-results">परिणामों पर वापस जाएं</button>
+                        <button class="btn btn-primary" id="download-application">आवेदन डाउनलोड करें</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Farmer Dashboard Section -->
+        <section class="dashboard" id="score-content" style="display: none;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>किसान डैशबोर्ड</h2>
+                    <p>अपने क्रेडिट प्रोफाइल, ऋण आवेदन और कृषि अंतर्दृष्टि को एक ही स्थान पर ट्रैक करें</p>
+                </div>
+                
+                <div class="dashboard-tabs">
+                    <div class="tab active" data-tab="overview">अवलोकन</div>
+                    <div class="tab" data-tab="credit">क्रेडिट स्कोर</div>
+                    <div class="tab" data-tab="loans">मेरे ऋण</div>
+                    <div class="tab" data-tab="insights">फार्म अंतर्दृष्टि</div>
+                </div>
+                
+                <div class="tab-content active" id="overview">
+                    <div class="dashboard-grid">
+                        <div class="metric-card">
+                            <div class="metric-label">वर्तमान क्रेडिट स्कोर</div>
+                            <div class="metric-value">742</div>
+                            <div class="metric-label">अच्छा</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">सक्रिय ऋण</div>
+                            <div class="metric-value">2</div>
+                            <div class="metric-label">कुल ₹1,25,000</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">अगली कटाई</div>
+                            <div class="metric-value">45 दिन</div>
+                            <div class="metric-label">गेहूं की फसल</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">मौसम जोखिम</div>
+                            <div class="metric-value">कम</div>
+                            <div class="metric-label">सामान्य मानसून की भविष्यवाणी</div>
+                        </div>
+                    </div>
+                    
+                    <div class="credit-score-display">
+                        <h3>आपका कृषि क्रेडिट स्कोर</h3>
+                        <div class="score-value">742</div>
+                        <div class="score-category">अच्छा - प्रीमियम ऋण शर्तों के लिए पात्र</div>
+                        <div class="score-explanation">
+                            <h4>आपके स्कोर को प्रभावित करने वाले कारक:</h4>
+                            <ul>
+                                <li>+ लगातार चुकौती इतिहास (95% समय पर भुगतान)</li>
+                                <li>+ मजबूत फसल उपज पूर्वानुमान (क्षेत्रीय औसत से 12% ऊपर)</li>
+                                <li>+ विविध आय स्रोत (2 फसलें + डेयरी)</li>
+                                <li>- मध्यम ऋण-से-आय अनुपात (65%)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loan Application Form -->
+        <section class="loan-application" id="apply-content" style="display: none;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>ऋण के लिए आवेदन करें</h2>
+                    <p>हमारी सरलीकृत प्रक्रिया के साथ कुछ ही मिनटों में अपना आवेदन पूरा करें</p>
+                </div>
+                
+                <div class="form-container">
+                    <form id="loan-application-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">पूरा नाम *</label>
+                                <input type="text" id="fullName" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="aadhar">आधार नंबर *</label>
+                                <input type="text" id="aadhar" class="form-control" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">मोबाइल नंबर *</label>
+                                <input type="tel" id="phone" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pmKisan">PM-KISAN आईडी (यदि उपलब्ध हो)</label>
+                                <input type="text" id="pmKisan" class="form-control">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="address">खेत का पता *</label>
+                            <input type="text" id="address" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="landArea">भूमि क्षेत्र (एकड़ में) *</label>
+                                <input type="number" id="landArea" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cropType">मुख्य फसल *</label>
+                                <select id="cropType" class="form-control" required>
+                                    <option value="">चुनें</option>
+                                    <option value="wheat">गेहूं</option>
+                                    <option value="rice">धान</option>
+                                    <option value="corn">मक्का</option>
+                                    <option value="sugarcane">गन्ना</option>
+                                    <option value="cotton">कपास</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="loanAmount">ऋण राशि (₹) *</label>
+                                <input type="number" id="loanAmount" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="loanPurpose">ऋण का उद्देश्य *</label>
+                                <select id="loanPurpose" class="form-control" required>
+                                    <option value="">चुनें</option>
+                                    <option value="seeds">बीज और उर्वरक</option>
+                                    <option value="equipment">कृषि उपकरण</option>
+                                    <option value="irrigation">सिंचाई प्रणाली</option>
+                                    <option value="storage">भंडारण सुविधाएं</option>
+                                    <option value="other">अन्य</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="terms" required> 
+                                मैं नियम और शर्तों से सहमत हूं और क्रेडिट मूल्यांकन के लिए अपने डेटा के उपयोग की सहमति देता हूं
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px; font-size: 1.1rem;">
+                            पात्रता जांचें और आवेदन करें
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>कृषि रिन साथी</h3>
+                    <p>किसानों की समृद्धि, देश की प्रगति के लिए प्रौद्योगिकी, पारदर्शिता और निष्पक्षता के माध्यम से कृषि वित्तपोषण का परिवर्तन।</p>
+                </div>
+                <div class="footer-section">
+                    <h3>त्वरित लिंक</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">PM-KISAN पोर्टल</a></li>
+                        <li><a href="#">e-NAM राष्ट्रीय कृषि बाजार</a></li>
+                        <li><a href="#">मृदा स्वास्थ्य कार्ड</a></li>
+                        <li><a href="#">फसल बीमा ऐप</a></li>
+                        <li><a href="#">किसान सुविधा ऐप</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>संपर्क करें</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> support-krishi@digitalindia.gov.in</li>
+                        <li><i class="fas fa-phone"></i> टोल-फ्री: 1800-180-1551</li>
+                        <li><i class="fas fa-map-marker-alt"></i> कृषि भवन, नई दिल्ली</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2023 कृषि एवं किसान कल्याण मंत्रालय, भारत सरकार। सर्वाधिकार सुरक्षित।</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>लॉगिन</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginMobile">मोबाइल नंबर</label>
+                    <input type="tel" id="loginMobile" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">पासवर्ड</label>
+                    <input type="password" id="loginPassword" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary">लॉगिन</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>पंजीकरण</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="regName">पूरा नाम</label>
+                    <input type="text" id="regName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="regMobile">मोबाइल नंबर</label>
+                    <input type="tel" id="regMobile" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="regAadhar">आधार नंबर</label>
+                    <input type="text" id="regAadhar" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">पासवर्ड</label>
+                    <input type="password" id="regPassword" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary">पंजीकरण</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
